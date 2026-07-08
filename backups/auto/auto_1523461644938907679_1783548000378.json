@@ -1,0 +1,104 @@
+{
+  "trigger": "auto",
+  "takenAt": "2026-07-08T22:00:00.377Z",
+  "server": {
+    "id": "1523461644938907679",
+    "name": "mersincan kullanıcısının sunucusu",
+    "icon": null,
+    "description": null,
+    "ownerId": "1271083321715195960",
+    "memberCount": 4,
+    "verificationLevel": 0,
+    "premiumTier": 0
+  },
+  "roles": [
+    {
+      "id": "1523461675984879729",
+      "name": "bot",
+      "color": "#000000",
+      "hoist": false,
+      "mentionable": false,
+      "permissions": [
+        "Administrator"
+      ],
+      "position": 2
+    },
+    {
+      "id": "1524525295753887785",
+      "name": "dev1",
+      "color": "#000000",
+      "hoist": false,
+      "mentionable": false,
+      "permissions": [],
+      "position": 1
+    }
+  ],
+  "channels": [
+    {
+      "id": "1523461645836222696",
+      "name": "Metin Kanalları",
+      "type": 4,
+      "position": 0,
+      "parentId": null,
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0,
+      "permissionOverwrites": []
+    },
+    {
+      "id": "1523461645836222697",
+      "name": "Ses Kanalları",
+      "type": 4,
+      "position": 1,
+      "parentId": null,
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0,
+      "permissionOverwrites": []
+    },
+    {
+      "id": "1523461645836222698",
+      "name": "genel",
+      "type": 0,
+      "position": 0,
+      "parentId": "1523461645836222696",
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0,
+      "permissionOverwrites": []
+    },
+    {
+      "id": "1523461645836222700",
+      "name": "Genel",
+      "type": 2,
+      "position": 0,
+      "parentId": "1523461645836222697",
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0,
+      "permissionOverwrites": []
+    },
+    {
+      "id": "1524515162415955968",
+      "name": "log1",
+      "type": 0,
+      "position": 0,
+      "parentId": null,
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0,
+      "permissionOverwrites": []
+    },
+    {
+      "id": "1524515215096549377",
+      "name": "mod1",
+      "type": 0,
+      "position": 1,
+      "parentId": null,
+      "topic": null,
+      "nsfw": false,
+      "rateLimitPerUser": 0,
+      "permissionOverwrites": []
+    }
+  ]
+}
